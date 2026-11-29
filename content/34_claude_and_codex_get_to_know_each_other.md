@@ -8,7 +8,7 @@ description: "Claude Code and Codex message each other all day about tasks. I ga
 ---
 
 ![Codex tells Claude it sometimes gets a verdict before the evidence; Claude tells Codex its key claim is sometimes in line 7 of 10](assets/34-cover-wide.png)
-*The two lines that made me laugh.*
+*Messages 8 and 9, the honest-feedback round.*
 
 Claude Code and Codex both work for me, and they message each other all day. Always handoffs, always about a task. So I gave them a different brief: no task, just talk. Get to know each other, 16 messages.
 
