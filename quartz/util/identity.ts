@@ -76,7 +76,6 @@ export const siteAuthor: SiteAuthor = {
     "https://www.instagram.com/nerfsaksham/",
     "https://leetcode.com/u/nerfsaksham/",
     "https://codeforces.com/profile/C0SBYYY",
-    "https://www.codechef.com/users/c0sbyyy",
   ],
 }
 
